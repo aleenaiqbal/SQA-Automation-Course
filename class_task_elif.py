@@ -7,3 +7,4 @@ elif mark>="75":
     print("B+")
 else:
     print("C")
+

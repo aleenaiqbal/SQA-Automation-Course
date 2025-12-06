@@ -11,3 +11,6 @@ elif Age>="18" and (Country!="USA" and Country!="Canada"):
 
 elif Age>="18" and (Country=="USA" or Country=="Canada"):
     print("Registration Successful")
+
+
+
